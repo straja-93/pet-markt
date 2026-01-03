@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "composite": true,
+    "composite": false,
     "declarationMap": true,
     "emitDeclarationOnly": true,
     "importHelpers": true,
@@ -17,5 +17,9 @@
     "strict": true,
     "target": "es2022",
     "customConditions": ["@org/source"]
+  },
+  "paths": {
+    "@org/pet-markt-be": ["apps/pet-markt-be"],
+    "@org/pet-markt-web": ["apps/pet-markt-web"]
   }
 }
